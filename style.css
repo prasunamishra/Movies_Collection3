@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+
+body {
+    background: #f6f0fa; 
+    color: #3a2f4f;
+    padding: 30px;
+    line-height: 1.5;
+}
+
+
+h1, h2, h3 {
+    color: #2d1f3a;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+form {
+    background: #ffffff;
+    padding: 18px;
+    border: 1px solid #e4d9ef; 
+    border-radius: 10px;
+    width: 300px;               
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+
+input {
+    padding: 10px;             
+    border: 1px solid #e8d4ff; 
+    border-radius: 8px;
+    background: #fdf9ff;       
+    font-size: 14px;
+}
+
+
+button {
+    padding: 10px;
+    background: #d8b4fe;        
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #c084fc;        
+}
+
+#search-input {
+    padding: 10px;
+    width: 280px;              
+    border: 1px solid #f5c8e8;  
+    border-radius: 8px;
+    background: #fff7fb;        
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+#movie-list {
+    margin-top: 18px;
+}
+
+.movie-item {
+    background: #ffffff;
+    border: 1px solid #e8d4ff;
+    padding: 12px;             
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.movie-item button {
+    padding: 6px 10px;         
+    margin-left: 8px;
+    font-size: 13px;
+    background: #f5d0fe;       
+    color: #3a2f4f;
+    border-radius: 6px;
+}
+
+.movie-item button:hover {
+    background: #e9b8ff;        
+}
+
+
+hr {
+    border: none;
+    border-top: 1px solid #eadcf7;
+    margin: 26px 0;
+}

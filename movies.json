@@ -1,0 +1,40 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "3407",
+      "title": "Kantara",
+      "genre": "Suspence",
+      "year": 2024
+    },
+    {
+      "id": "693a",
+      "title": "Around The World in 80 Days",
+      "genre": "Story",
+      "year": 2000
+    },
+    {
+      "id": "55f8",
+      "title": "I",
+      "genre": "Story",
+      "year": 2016
+    }
+  ]
+}
